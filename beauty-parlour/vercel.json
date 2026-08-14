@@ -1,0 +1,10 @@
+{
+  "name": "pritis-beauty-world",
+  "version": 2,
+  "buildCommand": "",
+  "public": true,
+  "github": {
+    "enabled": true
+  },
+  "env": {}
+}

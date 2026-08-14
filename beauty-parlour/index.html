@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pritis Beauty World - Premium Beauty Services</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">Pritis</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="pages/services.html">Services</a></li>
+                <li><a href="pages/products.html">Products</a></li>
+                <li><a href="pages/about.html">About Us</a></li>
+                <li><a href="pages/contact.html">Contact Us</a></li>
+                <li><a href="pages/cart.html" class="cart-link"><i class="fas fa-shopping-cart"></i> Cart <span class="cart-count">0</span></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Pritis Beauty World</h1>
+            <p>Experience Premium Beauty & Personal Care Services</p>
+            <a href="pages/services.html" class="btn btn-primary">Explore Services</a>
+            <a href="pages/products.html" class="btn btn-secondary">Shop Products</a>
+        </div>
+    </section>
+
+    <!-- Featured Services Section -->
+    <section class="featured-services">
+        <div class="container">
+            <h2>Our Popular Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-spa"></i>
+                    <h3>Facial Treatment</h3>
+                    <p>Professional facials for all skin types</p>
+                    <p class="price">From ₹2,000</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-cut"></i>
+                    <h3>Hair Styling</h3>
+                    <p>Cut, color, and styling services</p>
+                    <p class="price">From ₹2,500</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-paint-brush"></i>
+                    <h3>Makeup</h3>
+                    <p>Professional makeup for any occasion</p>
+                    <p class="price">From ₹1,600</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-hand-holding-heart"></i>
+                    <h3>Nail Care</h3>
+                    <p>Manicure and pedicure services</p>
+                    <p class="price">From ₹1,200</p>
+                </div>
+            </div>
+            <a href="pages/services.html" class="btn btn-primary">View All Services</a>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="featured-products">
+        <div class="container">
+            <h2>Featured Products</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-bottle-water"></i>
+                    </div>
+                    <h3>Skincare Serum</h3>
+                    <p class="description">Organic skincare serum for glowing skin</p>
+                    <p class="price">₹2,500</p>
+                    <button class="btn-add-cart" onclick="addToCart('Skincare Serum', 2500)">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Makeup Set</h3>
+                    <p class="description">Complete makeup collection</p>
+                    <p class="price">₹4,150</p>
+                    <button class="btn-add-cart" onclick="addToCart('Makeup Set', 4150)">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-spray-can"></i>
+                    </div>
+                    <h3>Hair Spray</h3>
+                    <p class="description">Professional hold hair spray</p>
+                    <p class="price">₹1,600</p>
+                    <button class="btn-add-cart" onclick="addToCart('Hair Spray', 1600)">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-mortar-pestle"></i>
+                    </div>
+                    <h3>Face Mask</h3>
+                    <p class="description">Nourishing face mask treatment</p>
+                    <p class="price">₹2,050</p>
+                    <button class="btn-add-cart" onclick="addToCart('Face Mask', 2050)">Add to Cart</button>
+                </div>
+            </div>
+            <a href="pages/products.html" class="btn btn-primary">View All Products</a>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us">
+        <div class="container">
+            <h2>Why Choose Us</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <i class="fas fa-star"></i>
+                    <h3>Expert Staff</h3>
+                    <p>Highly trained beauty professionals</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Quality Products</h3>
+                    <p>Premium beauty products only</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-clock"></i>
+                    <h3>Fast Service</h3>
+                    <p>Quick and efficient appointments</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-dollar-sign"></i>
+                    <h3>Affordable Prices</h3>
+                    <p>Best value for money</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Stay Updated</h2>
+            <p>Subscribe to our newsletter for special offers and beauty tips</p>
+            <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>Your one-stop destination for premium beauty services and products.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="pages/about.html">About</a></li>
+                        <li><a href="pages/services.html">Services</a></li>
+                        <li><a href="pages/products.html">Products</a></li>
+                        <li><a href="pages/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>Phone: +1 (555) 123-4567</p>
+                    <p>Email: info@beautyparlour.com</p>
+                    <p>Hours: 9 AM - 9 PM Daily</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Pritis Beauty World. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>

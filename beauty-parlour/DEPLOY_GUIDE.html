@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deploy Pritis Beauty World - Quick Setup</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #1a365d 0%, #0f2847 100%);
+            color: #333;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+        h1 {
+            color: #1a365d;
+            margin-bottom: 10px;
+            font-size: 36px;
+        }
+        .subtitle {
+            color: #d4af37;
+            margin-bottom: 30px;
+            font-size: 18px;
+        }
+        .step {
+            background: #f7fafc;
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 4px solid #d4af37;
+            border-radius: 5px;
+        }
+        .step h2 {
+            color: #1a365d;
+            margin-bottom: 10px;
+            font-size: 20px;
+        }
+        .step p {
+            color: #4a5568;
+            margin: 8px 0;
+            line-height: 1.6;
+        }
+        .btn {
+            display: inline-block;
+            background: #d4af37;
+            color: #1a365d;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 10px 5px 10px 0;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        .btn:hover {
+            background: #1a365d;
+            color: #d4af37;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+        }
+        .warning {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+        .success {
+            background: #d4edda;
+            border-left: 4px solid #28a745;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+            color: #155724;
+        }
+        .code {
+            background: #2d3748;
+            color: #e2e8f0;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            margin: 10px 0;
+            overflow-x: auto;
+        }
+        .link-list {
+            list-style: none;
+            margin: 15px 0;
+        }
+        .link-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .link-list a {
+            color: #d4af37;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .link-list a:hover {
+            text-decoration: underline;
+        }
+        .progress {
+            display: flex;
+            justify-content: space-between;
+            margin: 30px 0;
+            gap: 10px;
+        }
+        .progress-item {
+            flex: 1;
+            text-align: center;
+            padding: 15px;
+            background: #f7fafc;
+            border-radius: 5px;
+            border: 2px solid #e2e8f0;
+        }
+        .progress-item.active {
+            border-color: #d4af37;
+            background: #fffaf0;
+        }
+        .progress-item.done {
+            border-color: #28a745;
+            background: #d4edda;
+        }
+        .progress-item .number {
+            font-size: 24px;
+            font-weight: bold;
+            color: #1a365d;
+            margin-bottom: 5px;
+        }
+        .progress-item.done .number {
+            color: #28a745;
+        }
+        .progress-item .label {
+            font-size: 12px;
+            color: #4a5568;
+        }
+        .faq {
+            background: #f7fafc;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+        .faq h3 {
+            color: #1a365d;
+            margin-top: 15px;
+            margin-bottom: 8px;
+        }
+        .faq p {
+            color: #4a5568;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Deploy Pritis Beauty World</h1>
+        <p class="subtitle">Get your website live on Vercel in 5 minutes</p>
+        
+        <div class="success">
+            ✅ <strong>Your website is ready!</strong> All files are optimized and configured for Vercel deployment.
+        </div>
+
+        <h2 style="color: #1a365d; margin: 30px 0 20px;">Deployment Steps:</h2>
+
+        <div class="step">
+            <h2>📁 Step 1: Prepare Files for Upload (This creates a ZIP)</h2>
+            <p>All your project files from <code>C:\home\beauty-parlour\</code> are ready to upload.</p>
+            <p><strong>Files included:</strong></p>
+            <ul style="margin-left: 20px; margin-top: 10px;">
+                <li>✅ index.html & 5 page templates</li>
+                <li>✅ styles/style.css (responsive design)</li>
+                <li>✅ scripts/main.js (cart & mobile menu)</li>
+                <li>✅ config.json (business configuration)</li>
+                <li>✅ vercel.json (deployment config)</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h2>🔗 Step 2: Create GitHub Repository</h2>
+            <p>We'll upload your files to GitHub first, then connect to Vercel.</p>
+            <ol style="margin-left: 20px;">
+                <li>Go to <a href="https://github.com/new" target="_blank" class="link-style">https://github.com/new</a></li>
+                <li>Enter Repository name: <code>pritis-beauty-world</code></li>
+                <li>Select "Public" (important for Vercel free tier)</li>
+                <li>Click "Create repository"</li>
+                <li>You'll see a page with upload instructions</li>
+                <li>Click "uploading an existing file" link</li>
+                <li>Drag & drop all files from <code>C:\home\beauty-parlour\</code></li>
+                <li>Click "Commit changes"</li>
+            </ol>
+            <a href="https://github.com/new" target="_blank" class="btn">Go to GitHub →</a>
+        </div>
+
+        <div class="step">
+            <h2>⚡ Step 3: Deploy to Vercel</h2>
+            <p>Connect your GitHub repo to Vercel and deploy automatically.</p>
+            <ol style="margin-left: 20px;">
+                <li>Go to <a href="https://vercel.com/new" target="_blank" class="link-style">https://vercel.com/new</a></li>
+                <li>Click "Import Project"</li>
+                <li>Paste your GitHub repository URL</li>
+                <li>Click "Import"</li>
+                <li>Configure (leave defaults):
+                    <ul style="margin: 10px 0 10px 20px;">
+                        <li>Project Name: pritis-beauty-world</li>
+                        <li>Build Command: (leave empty)</li>
+                        <li>Output Directory: (leave empty)</li>
+                    </ul>
+                </li>
+                <li>Click "Deploy" 🚀</li>
+                <li>⏳ Wait 30-60 seconds...</li>
+                <li>✅ You'll get a live URL!</li>
+            </ol>
+            <a href="https://vercel.com/new" target="_blank" class="btn">Go to Vercel →</a>
+        </div>
+
+        <div class="step">
+            <h2>📱 Step 4: Test Your Live Website</h2>
+            <p>After deployment, you'll receive a URL like:</p>
+            <div class="code">https://pritis-beauty-world.vercel.app</div>
+            <p><strong>Test on:</strong></p>
+            <ul style="margin-left: 20px; margin-top: 10px;">
+                <li>✅ Desktop browser</li>
+                <li>✅ Mobile phone (iPhone/Android)</li>
+                <li>✅ Tablet</li>
+                <li>✅ Different screen sizes</li>
+            </ul>
+            <p style="margin-top: 15px;"><strong>What to check:</strong></p>
+            <ul style="margin-left: 20px;">
+                <li>📱 Navigation works on mobile (hamburger menu)</li>
+                <li>💰 All prices show in ₹ (INR)</li>
+                <li>🛒 Shopping cart functionality</li>
+                <li>🎨 Premium navy/gold color scheme</li>
+                <li>📄 All pages load correctly</li>
+            </ul>
+        </div>
+
+        <div class="warning">
+            <strong>⏱️ Time Required:</strong> About 5-10 minutes to complete all steps
+        </div>
+
+        <div class="step" style="background: #d4edda; border-left-color: #28a745;">
+            <h2 style="color: #155724;">✅ After Going Live</h2>
+            <p style="color: #155724;">Once deployed, you can:</p>
+            <ul style="margin-left: 20px; color: #155724;">
+                <li>✨ Add a custom domain (pritisbeautyworld.com)</li>
+                <li>📧 Enable contact form notifications</li>
+                <li>🔐 Enable SSL/HTTPS (automatic)</li>
+                <li>📊 View analytics in Vercel dashboard</li>
+                <li>🚀 Auto-deploy updates from GitHub</li>
+            </ul>
+        </div>
+
+        <div class="faq">
+            <h3>❓ Common Questions</h3>
+            
+            <p><strong>Q: Do I need a credit card?</strong></p>
+            <p>A: No! Vercel's free tier is perfect for your website.</p>
+            
+            <p><strong>Q: Will it work on mobile?</strong></p>
+            <p>A: Yes! It's fully responsive and tested for all devices.</p>
+            
+            <p><strong>Q: How long until it's live?</strong></p>
+            <p>A: Usually 30-60 seconds after clicking deploy.</p>
+            
+            <p><strong>Q: Can I change the domain?</strong></p>
+            <p>A: Yes! Vercel allows free .vercel.app or custom domains.</p>
+            
+            <p><strong>Q: What if something goes wrong?</strong></p>
+            <p>A: Check Vercel's deployment logs (they show detailed errors).</p>
+        </div>
+
+        <div style="text-align: center; margin-top: 40px; padding-top: 20px; border-top: 2px solid #e2e8f0;">
+            <h3 style="color: #1a365d; margin-bottom: 15px;">Ready to deploy?</h3>
+            <a href="https://github.com/new" target="_blank" class="btn" style="font-size: 16px; padding: 15px 30px;">1️⃣ Create GitHub Repo</a>
+            <a href="https://vercel.com/new" target="_blank" class="btn" style="font-size: 16px; padding: 15px 30px;">2️⃣ Deploy to Vercel</a>
+            <p style="margin-top: 20px; color: #4a5568;">
+                <strong>Share your live URL with me once it's deployed!</strong> 🌟
+            </p>
+        </div>
+    </div>
+</body>
+</html>

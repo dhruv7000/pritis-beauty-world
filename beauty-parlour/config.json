@@ -1,0 +1,80 @@
+{
+  "businessName": "Pritis Beauty World",
+  "businessLogoText": "Pritis",
+  "contact": {
+    "phone1": "+91 (555) 123-4567",
+    "phone2": "+91 (555) 987-6543",
+    "email": "info@pritisbeautyworld.com",
+    "supportEmail": "support@pritisbeautyworld.com",
+    "address": "123 Beauty Street, Fashion City, India"
+  },
+  "businessHours": {
+    "weekdays": "9 AM - 8 PM",
+    "saturday": "10 AM - 9 PM",
+    "sunday": "11 AM - 7 PM"
+  },
+  "socialMedia": {
+    "facebook": "https://facebook.com/beautyparlour",
+    "instagram": "https://instagram.com/beautyparlour",
+    "twitter": "https://twitter.com/beautyparlour",
+    "youtube": "https://youtube.com/beautyparlour"
+  },
+  "colors": {
+    "primary": "#d4169f",
+    "secondary": "#7c1f66",
+    "accent": "#f77db6",
+    "textColor": "#333",
+    "lightText": "#666",
+    "backgroundColor": "#f9f7f4"
+  },
+  "coupons": [
+    {
+      "code": "SAVE10",
+      "discount": 0.10,
+      "description": "10% off"
+    },
+    {
+      "code": "SAVE20",
+      "discount": 0.20,
+      "description": "20% off"
+    },
+    {
+      "code": "BEAUTY",
+      "discount": 0.15,
+      "description": "15% off"
+    }
+  ],
+  "shipping": {
+    "flatRate": 400,
+    "currency": "INR",
+    "taxRate": 0.10
+  },
+  "team": [
+    {
+      "name": "Sarah Johnson",
+      "role": "Owner & Head Stylist",
+      "bio": "Expert in hair styling and coloring with 15 years of experience"
+    },
+    {
+      "name": "Emily Davis",
+      "role": "Makeup Artist",
+      "bio": "Professional makeup artist specializing in bridal and event makeup"
+    },
+    {
+      "name": "Jessica Brown",
+      "role": "Skin Care Specialist",
+      "bio": "Certified esthetician with expertise in facials and skincare"
+    },
+    {
+      "name": "Lisa Martinez",
+      "role": "Nail Technician",
+      "bio": "Expert in manicure, pedicure, and nail art designs"
+    }
+  ],
+  "statistics": {
+    "happyCustomers": "10,000+",
+    "yearsExperience": "15+",
+    "servicesOffered": "50+",
+    "rating": "5 Stars"
+  }
+}

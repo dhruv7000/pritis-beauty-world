@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Pritis Beauty World</title>
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">Pritis</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="cart.html" class="cart-link"><i class="fas fa-shopping-cart"></i> Cart <span class="cart-count">0</span></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="header-content">
+            <h1>Our Products</h1>
+            <p>Premium beauty and skincare products</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-controls">
+                <button class="filter-btn active" onclick="filterProducts('all')">All Products</button>
+                <button class="filter-btn" onclick="filterProducts('skincare')">Skincare</button>
+                <button class="filter-btn" onclick="filterProducts('haircare')">Hair Care</button>
+                <button class="filter-btn" onclick="filterProducts('makeup')">Makeup</button>
+                <button class="filter-btn" onclick="filterProducts('tools')">Tools & Accessories</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid-full">
+                <!-- Skincare Products -->
+                <div class="product-card" data-category="skincare">
+                    <div class="product-image">
+                        <i class="fas fa-bottle-water"></i>
+                    </div>
+                    <h3>Hydrating Face Serum</h3>
+                    <p class="description">Deep hydrating serum for all skin types</p>
+                    <p class="rating">⭐⭐⭐⭐⭐ (125 reviews)</p>
+                    <p class="price">₹2,500</p>
+                    <button class="btn-add-cart" onclick="addToCart('Hydrating Face Serum', 2500)">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="skincare">
+                    <div class="product-image">
+                        <i class="fas fa-mortar-pestle"></i>
+                    </div>
+                    <h3>Nourishing Face Mask</h3>
+                    <p class="description">Premium face mask for glowing skin</p>
+                    <p class="rating">⭐⭐⭐⭐⭐ (98 reviews)</p>
+                    <p class="price">₹2,050</p>
+                    <button class="btn-add-cart" onclick="addToCart('Nourishing Face Mask', 2050)">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="skincare">
+                    <div class="product-image">
+                        <i class="fas fa-soap"></i>
+                    </div>
+                    <h3>Gentle Facial Cleanser</h3>
+                    <p class="description">Mild cleanser for sensitive skin</p>
+                    <p class="rating">⭐⭐⭐⭐ (87 reviews)</p>
+                    <p class="price">₹1,575</p>
+                    <button class="btn-add-cart" onclick="addToCart('Gentle Facial Cleanser', 1575)">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="skincare">
+                    <div class="product-image">
+                        <i class="fas fa-droplet"></i>
+                    </div>
+                    <h3>Anti-Aging Eye Cream</h3>
+                    <p class="description">Reduces fine lines and dark circles</p>
+                    <p class="rating">⭐⭐⭐⭐⭐ (156 reviews)</p>
+                    <p class="price">₹2,900</p>
+                    <button class="btn-add-cart" onclick="addToCart('Anti-Aging Eye Cream', 2900)">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="skincare">
+                    <div class="product-image">
+                        <i class="fas fa-lotion-bottle"></i>
+                    </div>
+                    <h3>Moisturizing Body Lotion</h3>
+                    <p class="description">Silky smooth body lotion with SPF</p>
+                    <p class="rating">⭐⭐⭐⭐ (112 reviews)</p>
+                    <p class="price">₹1,650</p>
+                    <button class="btn-add-cart" onclick="addToCart('Moisturizing Body Lotion', 1650)">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="skincare">
+                    <div class="product-image">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <h3>Sunscreen SPF 50</h3>
+                    <p class="description">Lightweight UV protection sunscreen</p>
+                    <p class="rating">⭐⭐⭐⭐⭐ (203 reviews)</p>
+                    <p class="price">₹1,900</p>
+                    <button class="btn-add-cart" onclick="addToCart('Sunscreen SPF 50', 1900)">Add to Cart</button>
+                </div>
+
+                <!-- Hair Care Products -->
+                <div class="product-card" data-category="haircare">
+                    <div class="product-image">
+                        <i class="fas fa-spray-can"></i>
+                    </div>
+                    <h3>Professional Hair Spray</h3>
+                    <p class="description">Strong hold without flaking</p>
+                    <p class="rating">⭐⭐⭐⭐⭐ (134 reviews)</p>
+                    <p class="price">₹1,650</p>
+                    <button class="btn-add-cart" onclick="addToCart('Professional Hair Spray', 1650)">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="haircare">
+                    <div class="product-image">
+                        <i class="fas fa-shampoo"></i>
+                    </div>
+                    <h3>Premium Shampoo</h3>
+                    <p class="description">Nourishing shampoo for all hair types</p>
+                    <p class="rating">⭐⭐⭐⭐ (145 reviews)</p>
+                    <p class="price">₹1,400</p>
+                    <button class="btn-add-cart" onclick="addToCart('Premium Shampoo', 1400)">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="haircare">
+                    <div class="product-image">
+                        <i class="fas fa-conditioning"></i>
+                    </div>
+                    <h3>Luxurious Conditioner</h3>
+                    <p class="description">Deep conditioning treatment</p>
+                    <p class="rating">⭐⭐⭐⭐⭐ (167 reviews)</p>
+                    <p class="price">₹1,490</p>
+                    <button class="btn-add-cart" onclick="addToCart('Luxurious Conditioner', 1490)">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="haircare">
+                    <div class="product-image">
+                        <i class="fas fa-oil-can"></i>
+                    </div>
+                    <h3>Hair Growth Oil</h3>
+                    <p class="description">Natural oil for hair growth and shine</p>
+                    <p class="rating">⭐⭐⭐⭐ (98 reviews)</p>
+                    <p class="price">₹1,825</p>
+                    <button class="btn-add-cart" onclick="addToCart('Hair Growth Oil', 1825)">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="haircare">
+                    <div class="product-image">
+                        <i class="fas fa-hair-dryer"></i>
+                    </div>
+                    <h3>Hair Serum</h3>
+                    <p class="description">Anti-frizz smoothing serum</p>
+                    <p class="rating">⭐⭐⭐⭐⭐ (156 reviews)</p>
+                    <p class="price">₹1,575</p>
+                    <button class="btn-add-cart" onclick="addToCart('Hair Serum', 1575)">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="haircare">
+                    <div class="product-image">
+                        <i class="fas fa-wind"></i>
+                    </div>
+                    <h3>Hair Mask Treatment</h3>
+                    <p class="description">Weekly deep conditioning mask</p>
+                    <p class="rating">⭐⭐⭐⭐ (121 reviews)</p>
+                    <p class="price">₹1,990</p>
+                    <button class="btn-add-cart" onclick="addToCart('Hair Mask Treatment', 1990)">Add to Cart</button>
+                </div>
+
+                <!-- Makeup Products -->
+                <div class="product-card" data-category="makeup">
+                    <div class="product-image">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Professional Makeup Set</h3>
+                    <p class="description">Complete makeup collection with brushes</p>
+                    <p class="rating">⭐⭐⭐⭐⭐ (267 reviews)</p>
+                    <p class="price">₹4,150</p>
+                    <button class="btn-add-cart" onclick="addToCart('Professional Makeup Set', 4150)">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="makeup">
+                    <div class="product-image">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Liquid Foundation</h3>
+                    <p class="description">Full coverage liquid foundation</p>
+                    <p class="rating">⭐⭐⭐⭐ (189 reviews)</p>
+                    <p class="price">₹2,400</p>
+                    <button class="btn-add-cart" onclick="addToCart('Liquid Foundation', 2400)">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="makeup">
+                    <div class="product-image">
+                        <i class="fas fa-lipstick"></i>
+                    </div>
+                    <h3>Matte Lipstick Collection</h3>
+                    <p class="description">12 shades matte lipstick set</p>
+                    <p class="rating">⭐⭐⭐⭐⭐ (234 reviews)</p>
+                    <p class="price">₹2,900</p>
+                    <button class="btn-add-cart" onclick="addToCart('Matte Lipstick Collection', 2900)">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="makeup">
+                    <div class="product-image">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Eyeshadow Palette</h3>
+                    <p class="description">36 color eyeshadow palette</p>
+                    <p class="rating">⭐⭐⭐⭐⭐ (312 reviews)</p>
+                    <p class="price">₹3,325</p>
+                    <button class="btn-add-cart" onclick="addToCart('Eyeshadow Palette', 3325)">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="makeup">
+                    <div class="product-image">
+                        <i class="fas fa-mascara"></i>
+                    </div>
+                    <h3>Volumizing Mascara</h3>
+                    <p class="description">Waterproof volumizing mascara</p>
+                    <p class="rating">⭐⭐⭐⭐ (178 reviews)</p>
+                    <p class="price">₹1,650</p>
+                    <button class="btn-add-cart" onclick="addToCart('Volumizing Mascara', 1650)">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="makeup">
+                    <div class="product-image">
+                        <i class="fas fa-brush"></i>
+                    </div>
+                    <h3>Makeup Brush Set</h3>
+                    <p class="description">20 piece professional brush set</p>
+                    <p class="rating">⭐⭐⭐⭐⭐ (201 reviews)</p>
+                    <p class="price">₹2,500</p>
+                    <button class="btn-add-cart" onclick="addToCart('Makeup Brush Set', 2500)">Add to Cart</button>
+                </div>
+
+                <!-- Tools & Accessories -->
+                <div class="product-card" data-category="tools">
+                    <div class="product-image">
+                        <i class="fas fa-mirror"></i>
+                    </div>
+                    <h3>LED Makeup Mirror</h3>
+                    <p class="description">Adjustable LED mirror with magnification</p>
+                    <p class="rating">⭐⭐⭐⭐⭐ (145 reviews)</p>
+                    <p class="price">₹2,990</p>
+                    <button class="btn-add-cart" onclick="addToCart('LED Makeup Mirror', 2990)">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="tools">
+                    <div class="product-image">
+                        <i class="fas fa-hair-dryer"></i>
+                    </div>
+                    <h3>Hair Dryer</h3>
+                    <p class="description">Professional ionic hair dryer</p>
+                    <p class="rating">⭐⭐⭐⭐ (167 reviews)</p>
+                    <p class="price">₹4,975</p>
+                    <button class="btn-add-cart" onclick="addToCart('Hair Dryer', 4975)">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="tools">
+                    <div class="product-image">
+                        <i class="fas fa-straightener"></i>
+                    </div>
+                    <h3>Hair Straightener</h3>
+                    <p class="description">Ceramic ionic hair straightener</p>
+                    <p class="rating">⭐⭐⭐⭐⭐ (189 reviews)</p>
+                    <p class="price">₹4,150</p>
+                    <button class="btn-add-cart" onclick="addToCart('Hair Straightener', 4150)">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="tools">
+                    <div class="product-image">
+                        <i class="fas fa-curler"></i>
+                    </div>
+                    <h3>Hair Curler</h3>
+                    <p class="description">Automatic hair curler with heat control</p>
+                    <p class="rating">⭐⭐⭐⭐ (134 reviews)</p>
+                    <p class="price">₹3,325</p>
+                    <button class="btn-add-cart" onclick="addToCart('Hair Curler', 3325)">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="tools">
+                    <div class="product-image">
+                        <i class="fas fa-comb"></i>
+                    </div>
+                    <h3>Professional Comb Set</h3>
+                    <p class="description">5 piece professional comb set</p>
+                    <p class="rating">⭐⭐⭐⭐ (98 reviews)</p>
+                    <p class="price">₹1,240</p>
+                    <button class="btn-add-cart" onclick="addToCart('Professional Comb Set', 1240)">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="tools">
+                    <div class="product-image">
+                        <i class="fas fa-nail-file"></i>
+                    </div>
+                    <h3>Nail Care Kit</h3>
+                    <p class="description">Professional nail care tools set</p>
+                    <p class="rating">⭐⭐⭐⭐⭐ (156 reviews)</p>
+                    <p class="price">₹2,050</p>
+                    <button class="btn-add-cart" onclick="addToCart('Nail Care Kit', 2050)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>Your one-stop destination for premium beauty services and products.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>Phone: +1 (555) 123-4567</p>
+                    <p>Email: info@beautyparlour.com</p>
+                    <p>Hours: 9 AM - 9 PM Daily</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Pritis Beauty World. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../scripts/main.js"></script>
+</body>
+</html>

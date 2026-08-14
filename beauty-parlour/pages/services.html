@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Pritis Beauty World</title>
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">Pritis</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="cart.html" class="cart-link"><i class="fas fa-shopping-cart"></i> Cart <span class="cart-count">0</span></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="header-content">
+            <h1>Our Services</h1>
+            <p>Premium beauty services for every need</p>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="services-grid-full">
+        <div class="container">
+            <div class="services-list">
+                <!-- Hair Services -->
+                <div class="service-category">
+                    <h2><i class="fas fa-cut"></i> Hair Services</h2>
+                    <div class="service-items">
+                        <div class="service-item">
+                            <h3>Hair Cutting</h3>
+                            <p>Professional haircut with expert styling</p>
+                            <p class="price">From ₹2,000</p>
+                            <button class="btn-book" onclick="bookService('Hair Cutting', 2000)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Hair Coloring</h3>
+                            <p>Full hair color or touch-up with premium products</p>
+                            <p class="price">From ₹3,300</p>
+                            <button class="btn-book" onclick="bookService('Hair Coloring', 3300)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Hair Spa & Treatment</h3>
+                            <p>Deep conditioning and hair spa treatment</p>
+                            <p class="price">From ₹2,500</p>
+                            <button class="btn-book" onclick="bookService('Hair Spa & Treatment', 2500)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Hair Straightening</h3>
+                            <p>Keratin treatment or permanent straightening</p>
+                            <p class="price">From ₹4,150</p>
+                            <button class="btn-book" onclick="bookService('Hair Straightening', 4150)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Hair Styling</h3>
+                            <p>Special occasion styling and arrangement</p>
+                            <p class="price">From ₹2,900</p>
+                            <button class="btn-book" onclick="bookService('Hair Styling', 2900)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Bridal Hair</h3>
+                            <p>Complete bridal hair and makeup package</p>
+                            <p class="price">From ₹8,300</p>
+                            <button class="btn-book" onclick="bookService('Bridal Hair', 8300)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Facial Services -->
+                <div class="service-category">
+                    <h2><i class="fas fa-spa"></i> Facial Services</h2>
+                    <div class="service-items">
+                        <div class="service-item">
+                            <h3>Basic Facial</h3>
+                            <p>Cleansing, exfoliating, and moisturizing</p>
+                            <p class="price">From ₹2,000</p>
+                            <button class="btn-book" onclick="bookService('Basic Facial', 2000)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Hydrating Facial</h3>
+                            <p>Deep hydration treatment for dry skin</p>
+                            <p class="price">From ₹2,900</p>
+                            <button class="btn-book" onclick="bookService('Hydrating Facial', 2900)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Anti-Aging Facial</h3>
+                            <p>Reduces fine lines and wrinkles</p>
+                            <p class="price">From ₹3,700</p>
+                            <button class="btn-book" onclick="bookService('Anti-Aging Facial', 3700)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Chemical Peel</h3>
+                            <p>Professional chemical peel treatment</p>
+                            <p class="price">From ₹4,150</p>
+                            <button class="btn-book" onclick="bookService('Chemical Peel', 4150)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Acne Treatment</h3>
+                            <p>Specialized facial for acne-prone skin</p>
+                            <p class="price">From ₹2,500</p>
+                            <button class="btn-book" onclick="bookService('Acne Treatment', 2500)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Gold Facial</h3>
+                            <p>Luxury gold facial with anti-aging benefits</p>
+                            <p class="price">From ₹4,980</p>
+                            <button class="btn-book" onclick="bookService('Gold Facial', 4980)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nail Services -->
+                <div class="service-category">
+                    <h2><i class="fas fa-hand-holding-heart"></i> Nail Services</h2>
+                    <div class="service-items">
+                        <div class="service-item">
+                            <h3>Manicure</h3>
+                            <p>Basic or gel manicure with polish</p>
+                            <p class="price">From ₹1,200</p>
+                            <button class="btn-book" onclick="bookService('Manicure', 1200)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Pedicure</h3>
+                            <p>Foot care and polish application</p>
+                            <p class="price">From ₹1,650</p>
+                            <button class="btn-book" onclick="bookService('Pedicure', 1650)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Nail Art</h3>
+                            <p>Custom nail art design</p>
+                            <p class="price">From ₹2,050</p>
+                            <button class="btn-book" onclick="bookService('Nail Art', 2050)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Gel Extensions</h3>
+                            <p>Gel nail extensions with design</p>
+                            <p class="price">From ₹2,900</p>
+                            <button class="btn-book" onclick="bookService('Gel Extensions', 2900)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Acrylics</h3>
+                            <p>Acrylic nail application and design</p>
+                            <p class="price">From ₹2,500</p>
+                            <button class="btn-book" onclick="bookService('Acrylics', 2500)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Bridal Nails</h3>
+                            <p>Special bridal nail design and care</p>
+                            <p class="price">From ₹3,300</p>
+                            <button class="btn-book" onclick="bookService('Bridal Nails', 3300)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Makeup Services -->
+                <div class="service-category">
+                    <h2><i class="fas fa-paint-brush"></i> Makeup Services</h2>
+                    <div class="service-items">
+                        <div class="service-item">
+                            <h3>Basic Makeup</h3>
+                            <p>Everyday makeup application</p>
+                            <p class="price">From ₹1,650</p>
+                            <button class="btn-book" onclick="bookService('Basic Makeup', 1650)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Party Makeup</h3>
+                            <p>Glamorous makeup for parties and events</p>
+                            <p class="price">From ₹3,300</p>
+                            <button class="btn-book" onclick="bookService('Party Makeup', 3300)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Bridal Makeup</h3>
+                            <p>Professional bridal makeup service</p>
+                            <p class="price">From ₹6,225</p>
+                            <button class="btn-book" onclick="bookService('Bridal Makeup', 6225)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Eye Makeup</h3>
+                            <p>Specialized eye makeup application</p>
+                            <p class="price">From ₹2,050</p>
+                            <button class="btn-book" onclick="bookService('Eye Makeup', 2050)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Makeup Touch-up</h3>
+                            <p>Quick makeup touch-up and fix</p>
+                            <p class="price">From ₹1,200</p>
+                            <button class="btn-book" onclick="bookService('Makeup Touch-up', 1200)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Eyebrow Design</h3>
+                            <p>Threading, waxing, or tattooing</p>
+                            <p class="price">From ₹800</p>
+                            <button class="btn-book" onclick="bookService('Eyebrow Design', 800)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Other Services -->
+                <div class="service-category">
+                    <h2><i class="fas fa-leaf"></i> Other Services</h2>
+                    <div class="service-items">
+                        <div class="service-item">
+                            <h3>Threading</h3>
+                            <p>Hair removal using threading technique</p>
+                            <p class="price">From ₹650</p>
+                            <button class="btn-book" onclick="bookService('Threading', 650)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Waxing</h3>
+                            <p>Full body or partial waxing service</p>
+                            <p class="price">From ₹1,000</p>
+                            <button class="btn-book" onclick="bookService('Waxing', 1000)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Massage</h3>
+                            <p>Relaxing body or head massage</p>
+                            <p class="price">From ₹2,500</p>
+                            <button class="btn-book" onclick="bookService('Massage', 2500)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Beauty Consultation</h3>
+                            <p>Professional beauty and skin consultation</p>
+                            <p class="price">From ₹1,650</p>
+                            <button class="btn-book" onclick="bookService('Beauty Consultation', 1650)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Makeup Trial</h3>
+                            <p>Trial session for events or weddings</p>
+                            <p class="price">From ₹4,150</p>
+                            <button class="btn-book" onclick="bookService('Makeup Trial', 4150)">Book Now</button>
+                        </div>
+                        <div class="service-item">
+                            <h3>Package Deals</h3>
+                            <p>Customized service packages at special rates</p>
+                            <p class="price">Contact Us</p>
+                            <button class="btn-book" onclick="window.location.href='contact.html'">Contact</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking CTA -->
+    <section class="booking-cta">
+        <div class="container">
+            <h2>Ready to Book Your Service?</h2>
+            <p>Call us or contact through our website to schedule your appointment</p>
+            <a href="contact.html" class="btn btn-primary">Book an Appointment</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>Your one-stop destination for premium beauty services and products.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>Phone: +1 (555) 123-4567</p>
+                    <p>Email: info@beautyparlour.com</p>
+                    <p>Hours: 9 AM - 9 PM Daily</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Pritis Beauty World. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../scripts/main.js"></script>
+</body>
+</html>
